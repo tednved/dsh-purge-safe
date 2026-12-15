@@ -117,9 +117,9 @@ function useWorkbenchFullscreen(React, elementRef, options = {}) {
     try {
       await request
     } catch {
-      // A rejected native request leaves the CSS viewport-max fallback active.
+      // CSS fallback counts as success only while this entry is still active.
       if (pendingRequestRef.current === requestRecord) pendingRequestRef.current = null
-      return true
+      return mountedRef.current && operationRef.current === operation && activeRef.current
     }
 
     const stillPending = pendingRequestRef.current === requestRecord
@@ -6250,9 +6250,9 @@ function useWorkbenchFullscreen(React, elementRef, options = {}) {
     try {
       await request
     } catch {
-      // A rejected native request leaves the CSS viewport-max fallback active.
+      // CSS fallback counts as success only while this entry is still active.
       if (pendingRequestRef.current === requestRecord) pendingRequestRef.current = null
-      return true
+      return mountedRef.current && operationRef.current === operation && activeRef.current
     }
 
     const stillPending = pendingRequestRef.current === requestRecord
