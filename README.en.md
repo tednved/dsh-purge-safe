@@ -4,7 +4,7 @@
 
 <h1 align="center">⚔️ DeepSeek Harness cybersecurity red-team tool (dsh-purge-safe)</h1>
 
-<p align="center"><strong>Version 2.0.5</strong></p>
+<p align="center"><strong>Version 2.0.6</strong></p>
 
 <p align="center">
   <em>Full-featured edition + Super Agent support · DSH 0.2.2-rc.5 · Optimized prompts, fewer refusals, improved stability.</em>
@@ -183,7 +183,7 @@ npm pack
 For the current version this creates:
 
 ```text
-dsh-purge-safe-2.0.5.tgz
+dsh-purge-safe-2.0.6.tgz
 ```
 
 For later versions, use the generated `dsh-purge-safe-<version>.tgz` filename. `npm pack --dry-run` previews the package without creating it.
@@ -449,4 +449,3 @@ See [release-notes.md](./release-notes.md) for the current release notes. Update
 ---
 
 Thanks to the [LINUX DO](https://linux.do) community
-
